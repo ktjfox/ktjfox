@@ -1,4 +1,8 @@
 ## Hi there 👋
+# Hello, GitHub
+
+Merry Christmas 2026.  
+Starting my log here.
 
 <!--
 **ktjfox/ktjfox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
